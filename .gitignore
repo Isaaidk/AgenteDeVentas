@@ -1,0 +1,51 @@
+# ---------------------------------------------------------------------------
+# Secretos y variables de entorno
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!/.env.example
+!**/.env.example
+
+# Credenciales de Google Cloud (ADC)
+application_default_credentials.json
+*.gcloud-credentials.json
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
+
+# ---------------------------------------------------------------------------
+# Node.js / TypeScript
+# ---------------------------------------------------------------------------
+node_modules/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tsbuildinfo
+
+# ---------------------------------------------------------------------------
+# Configuración local de herramientas e IDE
+# ---------------------------------------------------------------------------
+.continue/
+.claude/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
